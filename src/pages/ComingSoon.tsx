@@ -61,7 +61,7 @@ export default function ComingSoon() {
       />
       <div className="absolute inset-0 bg-gradient-to-b from-primary-dark/85 via-primary-dark/70 to-primary-dark/90" />
 
-      <div className="container-x relative z-10 py-20 text-center">
+      <div className="container-x relative z-10 pt-[100px] py-20 text-center">
         <motion.span
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
